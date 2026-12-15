@@ -25,7 +25,7 @@ function Header() {
       <a href={routeHref('/services')} onClick={closeMenu}>Services</a>
       <a href={routeHref('/story')} onClick={closeMenu}>Our story</a>
       <a href={routeHref('/visit')} onClick={closeMenu}>Visit us</a>
-      <a className="nav-book" href="https://wa.me/0793622255" onClick={closeMenu}>Book an appointment <ArrowRight size={15} /></a>
+      <a className="nav-book" href="https://wa.me/256770760336" onClick={closeMenu}>Book an appointment <ArrowRight size={15} /></a>
     </nav>
   </header>
 }
@@ -40,7 +40,7 @@ function SectionLabel({ number, children }: { number: string; children: string }
 
 function ServiceCards() {
   return <div className="service-grid">{services.map((service) => <article className="service-card" key={service.number}>
-    <div className="service-photo" style={{ backgroundImage: `url(${img(service.image, 850)})` }}><span className="service-number">{service.number}</span><a className="service-arrow" href="https://wa.me/0793622255" aria-label={`Book ${service.title}`}><ArrowRight size={19} /></a></div>
+    <div className="service-photo" style={{ backgroundImage: `url(${img(service.image, 850)})` }}><span className="service-number">{service.number}</span><a className="service-arrow" href="https://wa.me/256770760336" aria-label={`Book ${service.title}`}><ArrowRight size={19} /></a></div>
     <div className="service-info"><div><h3>{service.title}</h3><p>{service.detail}</p></div><span className="price">{service.price}</span></div>
   </article>)}</div>
 }
@@ -51,7 +51,7 @@ function HomePage() {
       <div className="hero-content"><div className="eyebrow"><span /> YOUR STYLE, OUR PRIORITY</div>
         <h1>Look good.<br /><em>Feel confident.</em></h1>
         <p>Good hair has a way of changing everything.<br className="desktop-break" /> Come in as you are. Leave feeling like yourself.</p>
-        <div className="hero-actions"><a className="button button-gold" href="https://wa.me/0793622255">Book your chair <ArrowRight size={16} /></a><a className="text-link" href={routeHref('/services')}>Explore services <ArrowDown size={15} /></a></div>
+        <div className="hero-actions"><a className="button button-gold" href="https://wa.me/256770760336">Book your chair <ArrowRight size={16} /></a><a className="text-link" href={routeHref('/services')}>Explore services <ArrowDown size={15} /></a></div>
       </div><div className="hero-note"><Scissors size={16} /> GOOD HAIR. GOOD ENERGY.</div><div className="hero-index"><span>01</span> — 03</div>
     </section>
     <section className="intro home-intro"><SectionLabel number="01">A LITTLE ABOUT US</SectionLabel><div className="intro-copy">
@@ -66,7 +66,7 @@ function HomePage() {
 function ServicesPage() {
   return <div className="inner-page services-page"><div className="page-heading"><SectionLabel number="01">THE JAKOB SERVICE MENU</SectionLabel><h1>Find your <em>fresh look.</em></h1><p>From a quick clean-up to a whole new look, find the service that feels right for you.</p></div>
     <ServiceCards />
-    <div className="service-note"><Scissors size={20} /><p>Not sure what to book? Tell us the look you have in mind and we’ll help you choose.</p><a className="under-link" href="https://wa.me/0793622255">Let’s talk <ArrowRight size={16} /></a></div>
+    <div className="service-note"><Scissors size={20} /><p>Not sure what to book? Tell us the look you have in mind and we’ll help you choose.</p><a className="under-link" href="https://wa.me/256770760336">Let’s talk <ArrowRight size={16} /></a></div>
   </div>
 }
 
@@ -81,9 +81,9 @@ function StoryPage() {
 
 function VisitPage() {
   return <div className="inner-page visit-page"><div className="visit-page-photo" /><div className="visit-page-content"><SectionLabel number="03">YOUR CHAIR IS WAITING</SectionLabel><h1>Ready for a<br /><em>fresh start?</em></h1><p>Good people, good music and a great cut. Get in touch and we’ll save you a seat.</p>
-    <a className="button button-gold" href="https://wa.me/0793622255">Book on WhatsApp <ArrowRight size={16} /></a>
+    <a className="button button-gold" href="https://wa.me/256770760336">Book on WhatsApp <ArrowRight size={16} /></a>
     <div className="visit-details"><div><MapPin size={18} /><span>Find us at the salon<br /><small>Jakob Hairdressing & Styling</small></span></div><div><Clock3 size={18} /><span>Walk-ins welcome<br /><small>Appointments recommended</small></span></div></div>
-    <p className="visit-contact">Call or message <a href="tel:0793622255">079 3622 255</a></p>
+    <p className="visit-contact">Call or message <a href="tel:+256770760336">+256 770 760336</a></p>
   </div></div>
 }
 
