@@ -5,7 +5,9 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "predev": "node scripts/restore-index.mjs",
     "build": "tsc -b && vite build",
+    "prebuild": "node scripts/restore-index.mjs",
     "preview": "vite preview"
   },
   "dependencies": {
