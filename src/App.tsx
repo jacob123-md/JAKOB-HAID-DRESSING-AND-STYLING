@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import {
   ArrowDown, ArrowRight, Check, Clock3, Instagram,
   MapPin, Menu, Scissors, Sparkles, X,
@@ -11,6 +11,7 @@ const services = [
   { number: '03', title: 'Braids & Locs', detail: 'Protective styles with care in every detail.', price: 'From $45', image: 'photo-1529139574466-a303027c1d8b' },
 ]
 const img = (id: string, width = 1000) => `https://images.unsplash.com/${id}?auto=format&fit=crop&w=${width}&q=85`
+const routeHref = (path: string) => `/JAKOB-HAID-DRESSING-AND-STYLING/#${path}`
 
 function Header() {
   const [menuOpen, setMenuOpen] = useState(false)
@@ -21,9 +22,9 @@ function Header() {
       {menuOpen ? <X /> : <Menu />}
     </button>
     <nav className={menuOpen ? 'nav nav-open' : 'nav'}>
-      <a href="/services" onClick={closeMenu}>Services</a>
-      <a href="/story" onClick={closeMenu}>Our story</a>
-      <a href="/visit" onClick={closeMenu}>Visit us</a>
+      <a href={routeHref('/services')} onClick={closeMenu}>Services</a>
+      <a href={routeHref('/story')} onClick={closeMenu}>Our story</a>
+      <a href={routeHref('/visit')} onClick={closeMenu}>Visit us</a>
       <a className="nav-book" href="https://wa.me/0793622255" onClick={closeMenu}>Book an appointment <ArrowRight size={15} /></a>
     </nav>
   </header>
@@ -50,15 +51,15 @@ function HomePage() {
       <div className="hero-content"><div className="eyebrow"><span /> YOUR STYLE, OUR PRIORITY</div>
         <h1>Look good.<br /><em>Feel confident.</em></h1>
         <p>Good hair has a way of changing everything.<br className="desktop-break" /> Come in as you are. Leave feeling like yourself.</p>
-        <div className="hero-actions"><a className="button button-gold" href="https://wa.me/0793622255">Book your chair <ArrowRight size={16} /></a><a className="text-link" href="/services">Explore services <ArrowDown size={15} /></a></div>
+        <div className="hero-actions"><a className="button button-gold" href="https://wa.me/0793622255">Book your chair <ArrowRight size={16} /></a><a className="text-link" href={routeHref('/services')}>Explore services <ArrowDown size={15} /></a></div>
       </div><div className="hero-note"><Scissors size={16} /> GOOD HAIR. GOOD ENERGY.</div><div className="hero-index"><span>01</span> — 03</div>
     </section>
     <section className="intro home-intro"><SectionLabel number="01">A LITTLE ABOUT US</SectionLabel><div className="intro-copy">
-      <h2>More than a haircut.<br /><em>A feeling.</em></h2><div className="intro-right"><p>At JAKOB, great grooming starts with feeling welcome. We bring skilled hands, thoughtful care and a little extra confidence to every chair — for every style, every texture, every you.</p><a href="/story" className="under-link">Meet JAKOB <ArrowRight size={16} /></a></div>
+      <h2>More than a haircut.<br /><em>A feeling.</em></h2><div className="intro-right"><p>At JAKOB, great grooming starts with feeling welcome. We bring skilled hands, thoughtful care and a little extra confidence to every chair — for every style, every texture, every you.</p><a href={routeHref('/story')} className="under-link">Meet JAKOB <ArrowRight size={16} /></a></div>
     </div></section>
-    <section className="brand-essence"><div className="essence-motto"><span>OUR MOTTO</span><h2>Look good.<br /><em>Feel confident.</em><br />Be yourself.</h2></div><div className="essence-divider" /><div className="essence-purpose"><span>OUR MISSION</span><p>To deliver welcoming, quality hairdressing and grooming with care, creativity and professionalism for everyone.</p></div><div className="essence-divider" /><div className="essence-vision"><span>OUR VISION</span><p>To be the leading salon in our community and beyond, known for care, creativity and helping every person feel their best.</p><a className="under-link" href="/story">The JAKOB story <ArrowRight size={16} /></a></div></section>
-    <section className="home-services"><div><SectionLabel number="02">THE GOOD STUFF</SectionLabel><h2>Find your <em>fresh look.</em></h2><p>Thoughtful cuts and styling, tailored to you.</p></div><a className="button button-gold" href="/services">Explore all services <ArrowRight size={16} /></a></section>
-    <section className="home-visit"><div><SectionLabel number="03">YOUR CHAIR IS WAITING</SectionLabel><h2>Come on <em>in.</em></h2><p>Good people, good music and a great cut. We’d love to see you.</p></div><a className="under-link" href="/visit">Plan your visit <ArrowRight size={16} /></a></section>
+    <section className="brand-essence"><div className="essence-motto"><span>OUR MOTTO</span><h2>Look good.<br /><em>Feel confident.</em><br />Be yourself.</h2></div><div className="essence-divider" /><div className="essence-purpose"><span>OUR MISSION</span><p>To deliver welcoming, quality hairdressing and grooming with care, creativity and professionalism for everyone.</p></div><div className="essence-divider" /><div className="essence-vision"><span>OUR VISION</span><p>To be the leading salon in our community and beyond, known for care, creativity and helping every person feel their best.</p><a className="under-link" href={routeHref('/story')}>The JAKOB story <ArrowRight size={16} /></a></div></section>
+    <section className="home-services"><div><SectionLabel number="02">THE GOOD STUFF</SectionLabel><h2>Find your <em>fresh look.</em></h2><p>Thoughtful cuts and styling, tailored to you.</p></div><a className="button button-gold" href={routeHref('/services')}>Explore all services <ArrowRight size={16} /></a></section>
+    <section className="home-visit"><div><SectionLabel number="03">YOUR CHAIR IS WAITING</SectionLabel><h2>Come on <em>in.</em></h2><p>Good people, good music and a great cut. We’d love to see you.</p></div><a className="under-link" href={routeHref('/visit')}>Plan your visit <ArrowRight size={16} /></a></section>
   </>
 }
 
@@ -74,7 +75,7 @@ function StoryPage() {
     <section className="story-body"><h2>Good grooming<br /><em>starts with care.</em></h2><div><p>We believe a salon visit should feel as good as the result. That means a warm welcome, a careful listen and skilled hands that respect your personal style.</p><p>From modern cuts and fades to braids, locs and everyday grooming, we make space for every texture and every expression. You bring your ideas; we’ll bring the care and craft.</p></div></section>
     <section className="values-row story-values"><div className="value"><span className="value-icon"><Sparkles size={19} /></span><div><strong>Care in every detail</strong><small>Thoughtful service, start to finish.</small></div></div><div className="value"><span className="value-icon"><Scissors size={19} /></span><div><strong>Made for your style</strong><small>Looks that feel like you.</small></div></div><div className="value"><span className="value-icon"><Check size={19} /></span><div><strong>Good vibes, always</strong><small>A friendly seat is waiting.</small></div></div></section>
     <section className="purpose-grid"><div className="vision-panel"><span>OUR MISSION</span><p>To deliver welcoming, quality hairdressing and grooming with care, creativity and professionalism for everyone.</p></div><div className="vision-panel"><span>OUR VISION</span><p>To be the leading salon in our community and beyond, known for care, creativity and helping every person feel their best.</p></div></section>
-    <div className="story-cta"><p>Come as you are.<br /><em>Leave feeling like you.</em></p><a className="button button-gold" href="/visit">Come meet us <ArrowRight size={16} /></a></div>
+    <div className="story-cta"><p>Come as you are.<br /><em>Leave feeling like you.</em></p><a className="button button-gold" href={routeHref('/visit')}>Come meet us <ArrowRight size={16} /></a></div>
   </div>
 }
 
@@ -87,7 +88,12 @@ function VisitPage() {
 }
 
 function App() {
-  const path = window.location.pathname.replace(/\/+$/, '') || '/'
+  const [path, setPath] = useState(() => window.location.hash.slice(1) || '/')
+  useEffect(() => {
+    const updatePath = () => setPath(window.location.hash.slice(1) || '/')
+    window.addEventListener('hashchange', updatePath)
+    return () => window.removeEventListener('hashchange', updatePath)
+  }, [])
   const page = path === '/services' ? <ServicesPage /> : path === '/story' ? <StoryPage /> : path === '/visit' ? <VisitPage /> : <HomePage />
   return <main className={path === '/' ? 'site home-site' : 'site inner-site'}><Header />{page}<Footer /></main>
 }
