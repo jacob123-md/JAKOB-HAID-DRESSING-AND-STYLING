@@ -54,6 +54,35 @@
 .brand-compact .brand-mark{width:34px;height:34px}
 .brand-compact .brand-name{font-size:12px}
 .brand-compact .brand-subname{font-size:6px}
+
+/* Warm cream theme for the home page only. */
+.home-site{--gold:#9b711f;--muted:#706a5f;--black:#f5f1e7;color:#25221c;background:#f5f1e7}
+.home-site .header{border-color:#25221c24}
+.home-site .brand-name{color:#25221c}
+.home-site .brand-subname,.home-site .brand-name span{color:#696357}
+.home-site .nav{color:#343027}
+.home-site .nav-book{color:#765613;border-color:#9b711f}
+.home-site .hero{background:#f5f1e7}
+.home-site .hero-image{opacity:.18;filter:saturate(.65)}
+.home-site .hero-shade{background:linear-gradient(90deg,rgba(245,241,231,.98) 0%,rgba(245,241,231,.91) 38%,rgba(245,241,231,.55) 76%,rgba(245,241,231,.38) 100%),linear-gradient(0deg,rgba(245,241,231,.65),transparent 38%)}
+.home-site .eyebrow{color:#554e40}
+.home-site .hero-content>p{color:#5e594f}
+.home-site .text-link,.home-site .under-link{color:#302c23}
+.home-site .hero-note,.home-site .hero-index{color:#5f594e}
+.home-site .brand-essence{background:#eee8da;color:#25221c}
+.home-site .essence-vision p,.home-site .essence-purpose p{color:#514b40}
+.home-site .essence-divider{background:#25221c24}
+.home-site .essence-vision .under-link{color:#765613;border-color:#b7a06b}
+.home-site .home-services,.home-site .home-visit{background:#f5f1e7;color:#25221c}
+.home-site .home-visit{border-color:#d9d1c0}
+.home-site .home-services>div>p,.home-site .home-visit>div>p{color:#625c51}
+.home-site .home-visit .under-link{color:#765613;border-color:#b7a06b}
+.home-site .footer-tag,.home-site .copyright{color:#6d675b}
+@media(max-width:650px){
+  .home-site .nav{background:#eee8da;border-color:#d2c9b6}
+  .home-site .nav>a:not(.nav-book){border-color:#25221c20}
+  .home-site .menu-toggle{color:#25221c}
+}
 .brand-essence{padding:65px 10%;display:grid;grid-template-columns:.8fr 1px 1.05fr 1px 1.05fr;align-items:center;gap:4%;background:#181714}
 .essence-motto>span,.essence-vision>span,.vision-panel>span{font-size:8px;letter-spacing:.22em;color:var(--gold)}
 .essence-motto h2{font-size:37px;font-weight:500;letter-spacing:-.04em;line-height:1.1;margin:17px 0 0}
