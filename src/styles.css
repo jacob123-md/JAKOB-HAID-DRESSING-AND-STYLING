@@ -83,6 +83,10 @@
   .home-site .nav>a:not(.nav-book){border-color:#25221c20}
   .home-site .menu-toggle{color:#25221c}
 }
+.brand{gap:0;padding:2px 5px;background:#090807}
+.brand-mark{display:block;width:126px;height:78px;object-fit:contain;color:inherit}
+.brand-compact .brand-mark{width:102px;height:63px}
+@media(max-width:650px){.brand-mark{width:104px;height:64px}.brand-compact .brand-mark{width:92px;height:57px}}
 .brand-essence{padding:65px 10%;display:grid;grid-template-columns:.8fr 1px 1.05fr 1px 1.05fr;align-items:center;gap:4%;background:#181714}
 .essence-motto>span,.essence-vision>span,.vision-panel>span{font-size:8px;letter-spacing:.22em;color:var(--gold)}
 .essence-motto h2{font-size:37px;font-weight:500;letter-spacing:-.04em;line-height:1.1;margin:17px 0 0}
